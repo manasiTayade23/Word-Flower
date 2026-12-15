@@ -2,6 +2,8 @@
 
 Hey, thanks for connecting! 💌
 
+⭐ If you liked it, please **star this repo**. It helps a lot! ⭐
+
 This makes a 3D lotus out of the words **"I love you"** in about 40 languages. The words fly in from every direction, form a bud, and then bloom.
 
 ## How to make your flower
@@ -14,5 +16,3 @@ This makes a 3D lotus out of the words **"I love you"** in about 40 languages. T
 That's it, no coding needed.
 
 ---
-
-⭐ If you liked it, please **star this repo**. It helps a lot! ⭐
